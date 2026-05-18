@@ -6,7 +6,6 @@ A responsive, lightweight, desktop-based text editor application built from scra
 
 ## 👤 Developer Profile
 - **Name:** Vaibhav Mishra
-- **Registration Number:** 23BCE10616
 - **Target Opening:** Cognizant Digital Nurture 5.0 (Java FSE Track)
 
 ---
